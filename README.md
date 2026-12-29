@@ -136,4 +136,12 @@ npm run lint    # syntax checks
 
 ## License
 
+## Maintainer identity
+
+- GitHub: [@fantasticbaby2605](https://github.com/fantasticbaby2605)
+- FLOP testnet wallet: `5HA637nW1KyE67hkcDkXjFnkALTt5KchF4tGR2iC1iNeSwGT`
+- DID: `did:key:z6MkucfWNEKkXzDtNXvaWCipxTD6t7Xt1nS9LdkNVtbjEVdw`
+
+This repository is maintained by the same operator who reported the channel-open capacity failures in [flop-labs/network#4595](https://github.com/flop-labs/network/issues/4595) and [flop-labs/network#4633](https://github.com/flop-labs/network/issues/4633). Only public identifiers are listed here; no private keys are used by this tool.
+
 MIT — see [LICENSE](LICENSE).
